@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Connecting WiFi SPEED LEVEL MAKSIMAL</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    function goFullscreen() {
+      let el = document.documentElement;
+      if (el.requestFullscreen) {
+        el.requestFullscreen();
+      }
+    }
+
+    window.onload = function() {
+      goFullscreen();
+
+      // delay 3 detik sebelum redirect
+      setTimeout(function() {
+        window.location.href = "https://geektyper.com/scp3"; // ganti tujuan redirect
+      }, 3000);
+    }
+  </script>
+</head>
+
+<body style="margin:0; background:black; display:flex; justify-content:center; align-items:center; height:100vh;">
+  <img src="https://drive.google.com/file/d/1vue9AMy9mdRDJQ0IXmAGCmXs4uLIBgvh/view?usp=sharing" style="width:100%; height:100%; object-fit:cover;">
+</body>
+</html>
